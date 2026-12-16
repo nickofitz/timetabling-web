@@ -3,6 +3,8 @@
 Sube los datos de una facultad (salas, docentes, secciones, disponibilidades), elige un
 solver y obtén un horario sin choques, verificado por un auditor independiente.
 
+**[Abrir la aplicación](https://timetabling-web.vercel.app)**: incluye cinco ejemplos descargables, de 3 a 200 secciones.
+
 Es la capa web de dos proyectos anteriores, que usa sin modificarlos:
 
 - [academic-timetabling-demo](https://github.com/nickofitz/academic-timetabling-demo): formato
